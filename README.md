@@ -15,6 +15,7 @@ I work at the intersection of geospatial science and sustainability assurance: t
 
 - **[ESG Supplier Audit Dashboard](https://github.com/ReyZey18/esg-supplier-audit-dashboard)** — supplier audit findings, corrective-action tracking and place-based climate/country risk scoring for 24 synthetic supplier sites in 16 countries and 11 sectors, with a static HTML dashboard and tests. Synthetic data only.
 - **[EO ML Vegetation Stress](https://github.com/ReyZey18/eo-ml-vegetation-stress)** — predicting a vegetation stress index for Lombardy from Sentinel-2-style spectral features and weather covariates, with leave-one-region-out spatial cross-validation, model comparison (XGBoost R² 0.86) and permutation-importance explainability. Synthetic data only.
+- **[PostGIS Environmental Database](https://github.com/ReyZey18/postgis-environmental-database)** — PostgreSQL/PostGIS data model for environmental monitoring: 48 synthetic sites, 8 protected areas and 4,752 observations with lineage and quality flags, plus five spatial queries (inside/near protected areas, nearest neighbour, threshold exceedances, coverage gaps), Docker setup and tests. Synthetic data only.
 - **Urban heat and climate risk mapper** *(in progress)* — satellite land-surface temperature and NDVI to show neighbourhood heat exposure and where green areas help.
 - **Product carbon footprint calculator with audit trail** *(planned)* — GHG Protocol / ISO 14067 logic with emission-factor sources, uncertainty notes and an exportable evidence trail.
 
